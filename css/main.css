@@ -1657,3 +1657,21 @@ h1 {
 }
 
 /* Agregar más estilos según sea necesario */
+
+/* Gradasi bunga green-cream */
+:root {
+  --bunga-hijau: #1f7a4d;
+  --bunga-muda: #5fbf7a;
+  --bunga-cream: #fff3d1;
+}
+.flower__leaf {
+  background-color: transparent;
+  background-image: linear-gradient(to top, var(--bunga-hijau) 0%, var(--bunga-muda) 65%, var(--bunga-cream) 100%);
+}
+.flower__leaf--4 {
+  background-color: transparent;
+  background-image: linear-gradient(to top right, #145c39, var(--bunga-muda));
+}
+.flower__leafs::after {
+  background-color: var(--bunga-muda);
+}
