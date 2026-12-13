@@ -1725,3 +1725,7 @@ h1 {
 .flower__g-fr__leaf {
   background-image: linear-gradient(to bottom right, var(--daun-pink-muda) 45%, transparent 50%);
 }
+/* Semua daun di tangkai bunga = hijau */
+.flower__line__leaf {
+  background-image: linear-gradient(to top, rgba(20, 117, 122, 0.4), #5ed639) !important;
+}
