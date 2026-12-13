@@ -1675,3 +1675,35 @@ h1 {
 .flower__leafs::after {
   background-color: var(--bunga-muda);
 }
+
+/* Daun pink cerah */
+:root {
+  --daun-pink: #ff4fa8;
+  --daun-pink-muda: #ffb3da;
+}
+
+/* Daun di batang bunga */
+.flower__line__leaf {
+  background-image: linear-gradient(to top, var(--daun-pink), var(--daun-pink-muda));
+}
+
+/* Rumput dan daun panjang */
+.flower__grass,
+.flower__g-long,
+.long-g .leaf {
+  --c: var(--daun-pink);
+}
+
+.flower__g-right .leaf,
+.flower__g-fr .leaf {
+  border-left-color: var(--daun-pink);
+}
+
+/* Daun kecil di bagian depan */
+.flower__g-front__leaf {
+  background-image: linear-gradient(to bottom right, var(--daun-pink) 50%, transparent 50%);
+}
+
+.flower__g-fr__leaf {
+  background-image: linear-gradient(to bottom right, var(--daun-pink-muda) 45%, transparent 50%);
+}
